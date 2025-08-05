@@ -1,0 +1,22 @@
+# 환경 변수 파일
+.env
+
+# 의존성
+node_modules/
+
+# 로그 파일
+*.log
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+
+# IDE/에디터 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 임시 파일
+*.tmp
+*.temp
